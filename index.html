@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MATLA</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: rgb(35, 73, 64);
+            color: white;
+            font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+            line-height: 1.6;
+        }
+ 
+        main {
+            max-width: 32rem;
+            margin: 0 auto;
+            padding: 5rem 1.5rem;
+        }
+ 
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: normal;
+            text-align: center;
+        }
+ 
+        h2 {
+            margin: 3rem 0 1.5rem;
+            padding-bottom: 0.5rem;
+            font-size: 1.1rem;
+            font-weight: normal;
+            font-style: italic;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+        }
+ 
+        ol {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+ 
+        li + li {
+            margin-top: 0.75rem;
+        }
+ 
+        a {
+            display: flex;
+            align-items: baseline;
+            gap: 0.5rem;
+            color: white;
+            text-decoration: none;
+            font-size: 1.15rem;
+        }
+ 
+        /* dotted leader between the title and the page number */
+        a::after {
+            content: "";
+            order: 1;
+            flex: 1;
+            border-bottom: 2px dotted rgba(255, 255, 255, 0.45);
+            transform: translateY(-0.25em);
+        }
+ 
+        .page {
+            order: 2;
+            font-variant-numeric: oldstyle-nums;
+        }
+ 
+        a:hover .title,
+        a:focus-visible .title {
+            text-decoration: underline;
+            text-underline-offset: 0.2em;
+        }
+ 
+        a:focus-visible {
+            outline: 2px solid white;
+            outline-offset: 4px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Mistborn X Avatar the Last Airbender</h1>
+        <h2>Contents</h2>
+        <ol>
+            <li><a href="./full.html"><span class="title">Prologue: The arrival</span><span class="page">1</span></a></li>
+            <li><a href="./full.html?page=45"><span class="title">Chapter 1: The meeting</span><span class="page">45</span></a></li>
+            <li><a href="./full.html?page=58"><span class="title">Chapter 2: The beach</span><span class="page">58</span></a></li>
+            <li><a href="./full.html?page=77"><span class="title">Chapter 3: The blind berserker <em> -- Coming soon!</em></span><span class="page">77</span></a></li>
+        </ol>
+    </main>
+</body>
+</html>
+ 

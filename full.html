@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        a {
+            color: white;
+        }
+    </style>
+</head>
+<body style="background-color: rgb(35, 73, 64);">
+    <!-- Give the container an id instead of data-pdflipbook -->
+    <div id="book" style="height: 100vh;"></div>
+    <a href="/index.html">home</a>
+
+    <script src="pdflipbook.js"></script>
+    <script>
+        const container = document.getElementById('book');
+        const params = new URLSearchParams(window.location.search);
+        const page = Number(params.get('page'));
+
+        // 1. Create the book in JS so you get the instance back
+        const book = PDFlipbook.create(container, {
+            url: 'full.pdf'
+        });
+
+        // 2. Wait for the PDF to finish loading before jumping to the page
+        if (page > 1) {
+            container.addEventListener('flipbook:ready', () => {
+                book.goTo(page);
+            });
+        }
+    </script>
+</body>
+</html>
